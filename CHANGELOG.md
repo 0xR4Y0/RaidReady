@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+
+- RaidReady Pro is on sale: one payment, one PC
+- The free version keeps the scan, fixes, tune-up, live monitor and raid list, plus 5 Raid Mode sessions and the full debrief for your latest raid
+
 ## 0.8.1
 
 - The moving map lines now run across the top bar as well as the sidebar

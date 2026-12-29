@@ -10,7 +10,7 @@
 
 RaidReady finds what's causing low FPS, stutter and FPS drops in Escape from Tarkov, explains it in plain English and helps you fix it. It checks your PC, Windows and Tarkov graphics settings, then shows your FPS after each raid with the likely reason for every dip.
 
-**Free to download. It's an early version, and every feature is free for now.**
+**Free to download and use.** Pro is an optional €6.99 one-time upgrade for one PC. It adds Raid Mode every time you play, the full debrief for every raid, map comparison and the full network breakdown.
 
 ## Find out why Tarkov stutters
 
