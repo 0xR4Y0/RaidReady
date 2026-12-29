@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/0xR4Y0/RaidReady/releases/latest"><img src="assets/banner.png" alt="RaidReady: find out what's holding your PC back in Escape from Tarkov, then fix it" width="100%"></a></p>
+<p align="center"><a href="https://github.com/0xR4Y0/RaidReady/releases/latest"><img src="assets/banner.png" alt="RaidReady, a free Escape from Tarkov FPS optimizer for Windows" width="100%"></a></p>
 
 <p align="center">
   <a href="https://github.com/0xR4Y0/RaidReady/releases/latest"><img src="https://img.shields.io/github/v/release/0xR4Y0/RaidReady?include_prereleases&label=Download&color=ff8f4f&labelColor=23262a&style=for-the-badge" alt="Download the latest version"></a>
@@ -6,30 +6,32 @@
   <img src="https://img.shields.io/badge/Built%20with-Rust-434950?labelColor=23262a&style=for-the-badge" alt="Built with Rust">
 </p>
 
-RaidReady scans your PC for the settings that cost you fps in Escape from Tarkov, explains each one in plain English and helps you fix it. After a raid it shows your fps and the likely reason for every dip.
+<h1 align="center">Escape from Tarkov FPS optimizer for Windows 11</h1>
 
-**It's an early version, and every feature is free for now.**
+RaidReady finds what's causing low FPS, stutter and FPS drops in Escape from Tarkov, explains it in plain English and helps you fix it. It checks your PC, Windows and Tarkov graphics settings, then shows your FPS after each raid with the likely reason for every dip.
 
-## See what caused every fps dip
+**Free to download. It's an early version, and every feature is free for now.**
 
-<p align="center"><img src="assets/debrief.gif" alt="Pointing at dips on a raid's fps chart to see what caused each one" width="100%"></p>
+## Find out why Tarkov stutters
 
-Leave RaidReady open while you play. Each raid gets its own debrief with average fps, 1% lows, ping, loading times and a chart. Point at a red mark to see whether it was another app, your processor, your graphics card, memory or a loading hitch.
+<p align="center"><img src="assets/debrief.gif" alt="Escape from Tarkov FPS chart showing what caused each FPS drop in a raid" width="100%"></p>
 
-## What it does
+Leave RaidReady open while you play. Each raid gets its own debrief with average FPS, 1% lows, ping, loading times and a chart. Point at a red mark to see whether it was another app, your processor, your graphics card, memory or a loading hitch.
+
+## What it does for Tarkov performance
 
 <table>
 <tr>
 <td width="50%" valign="top"><img src="assets/home.png" alt="Home page with a ready check, the last raid and things to fix"><br><b>Ready check</b><br>See at a glance if you're set for a raid, and what to sort first.</td>
-<td width="50%" valign="top"><img src="assets/pc.png" alt="Each PC part with its status"><br><b>Honest PC check</b><br>Checks your RAM speed, monitor refresh rate, processor threads, drivers and more. It also tells you when an upgrade isn't worth it.</td>
+<td width="50%" valign="top"><img src="assets/pc.png" alt="PC check for Escape from Tarkov showing CPU, GPU, RAM and monitor"><br><b>Honest PC check</b><br>Checks your RAM speed, monitor refresh rate, processor threads, drivers and more. It also tells you when an upgrade isn't worth it.</td>
 </tr>
 <tr>
-<td valign="top"><img src="assets/tarkov.png" alt="Tarkov graphics settings laid out like the game's menu"><br><b>Tarkov settings</b><br>Presets picked for your hardware. Your old settings are backed up first.</td>
-<td valign="top"><img src="assets/windows.png" alt="Windows options as simple switches"><br><b>Windows tune-up</b><br>One rule: switch on means optimised. Switch it off and your old setting comes back.</td>
+<td valign="top"><img src="assets/tarkov.png" alt="Best Escape from Tarkov graphics settings picked for your PC"><br><b>Tarkov graphics settings</b><br>Presets for high FPS or visibility, picked for your hardware. Your old settings are backed up first.</td>
+<td valign="top"><img src="assets/windows.png" alt="Windows 11 gaming optimisations as simple switches"><br><b>Windows 11 gaming tweaks</b><br>One rule: switch on means optimised. Switch it off and your old setting comes back.</td>
 </tr>
 <tr>
-<td valign="top"><img src="assets/raids.png" alt="List of raids with map, server, ping and fps"><br><b>Raid history</b><br>Every raid in Tarkov's own logs, with map, server, ping and loading time.</td>
-<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode settings"><br><b>Raid Mode</b><br>Keeps other apps off Tarkov's cores, calms any that get busy, and puts everything back afterwards. Discord is always left alone.</td>
+<td valign="top"><img src="assets/raids.png" alt="Tarkov raid history with map, server, ping and FPS"><br><b>Raid history</b><br>Every raid in Tarkov's own logs, with map, server, ping and loading time.</td>
+<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode keeping background apps off Tarkov's CPU cores"><br><b>Raid Mode</b><br>Keeps background apps off Tarkov's CPU cores, calms any that get busy, and puts everything back afterwards. Discord is always left alone.</td>
 </tr>
 </table>
 
@@ -37,7 +39,7 @@ There's also a live monitor with a crash forecast, a network test, junk and star
 
 <sub>Screenshots use sample data.</sub>
 
-## Get started
+## Download and install
 
 1. Download **RaidReady.zip** from the [latest release](https://github.com/0xR4Y0/RaidReady/releases/latest).
 2. Extract the whole folder. Keep the files together.
@@ -46,14 +48,26 @@ There's also a live monitor with a crash forecast, a network test, junk and star
 > [!NOTE]
 > Windows may say "Windows protected your PC", because the app isn't signed with a paid certificate yet. Check that you downloaded it from this page, then choose **More info** and **Run anyway**. Each release lists a SHA-256 checksum if you want to verify the file.
 
-**You need** 64-bit Windows 11 and Escape from Tarkov. Windows 10 hasn't been tested.
+**You need** 64-bit Windows 11 and Escape from Tarkov. It has settings for AMD Radeon and NVIDIA GeForce cards, though NVIDIA is untested so far. Windows 10 hasn't been tested.
 
 ## Questions
 
 <details>
+<summary><b>How do I get more FPS in Escape from Tarkov?</b></summary><br>
+
+Start with anything that's set up wrong: RAM below its rated speed, a monitor at the wrong refresh rate, old graphics drivers or heavy apps in the background. Then use Tarkov graphics settings that suit your PC. RaidReady checks all of these and lists the biggest wins first.
+</details>
+
+<details>
+<summary><b>Why does Tarkov stutter on a good PC?</b></summary><br>
+
+Tarkov leans hard on the processor and memory, so a fast graphics card alone doesn't stop stutter. Another app getting busy, memory filling up over a long session or loading during a raid can all cause it. The raid debrief shows which one is most likely for each dip.
+</details>
+
+<details>
 <summary><b>Can it get me banned?</b></summary><br>
 
-RaidReady doesn't inject anything, read the game's memory, change its program files or install a driver. It edits Tarkov's own settings file, only while the game is closed. Fps comes from Windows' own frame events, the method Intel's PresentMon uses.
+RaidReady doesn't inject anything, read the game's memory, change its program files or install a driver. It edits Tarkov's own settings file, only while the game is closed. FPS comes from Windows' own frame events, the method Intel's PresentMon uses.
 
 It's still an unofficial tool, and nobody outside Battlestate Games and BattlEye can promise how they treat other software.
 </details>
@@ -65,7 +79,7 @@ Some of the Windows settings it changes, the frame events it reads and driver in
 </details>
 
 <details>
-<summary><b>Will it double my fps?</b></summary><br>
+<summary><b>Will it double my FPS?</b></summary><br>
 
 No. The biggest gains come from fixing something that's wrong, like RAM running below its rated speed or a monitor stuck at a low refresh rate. If your PC is already set up well, expect small gains and fewer stutters.
 </details>
