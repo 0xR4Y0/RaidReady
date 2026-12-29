@@ -34,11 +34,11 @@ Every PC is different. Scores, fps ranges and advice are estimates, not promises
 
 ## Pro
 
-Pro is sold through Polar, which is the seller on your receipt and handles payment, tax and invoices. It's a single payment, not a subscription. Your key works on one PC at a time and is tied to that PC's motherboard. You can move it to a new PC from the Pro page.
+Pro is sold through Polar, which is the seller on your receipt and handles payment, tax and invoices. It's a single payment, not a subscription. Your key works on one PC. It's locked to that PC's motherboard and can't be moved to a different PC. If you reinstall Windows on the same PC, get in touch to have it reset. Sales are final, except where the law gives you a right to cancel or a refund.
 
 Pro checks your key online about once a day. It keeps working offline for up to 14 days between checks.
 
-Keys that are resold, shared publicly or refunded can be switched off.
+Keys that are resold, shared or refunded can be switched off.
 
 ## Our responsibility
 

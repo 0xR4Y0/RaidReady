@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.1
+
+- The moving map lines now run across the top bar as well as the sidebar
+- New Pro page that shows what each extra does
+- Clearer terms for Pro: one payment, one PC, locked to its hardware
+
 ## 0.8.0, first public release
 
 - PC scan with plain English fixes, and honest verdicts on your parts
