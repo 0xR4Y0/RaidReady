@@ -29,7 +29,7 @@ Leave RaidReady open while you play. Each raid gets its own debrief with average
 </tr>
 <tr>
 <td valign="top"><img src="assets/raids.png" alt="List of raids with map, server, ping and fps"><br><b>Raid history</b><br>Every raid in Tarkov's own logs, with map, server, ping and loading time.</td>
-<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode settings"><br><b>Raid Mode</b><br>Gives Tarkov priority while you play and puts everything back afterwards. Discord is always left alone.</td>
+<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode settings"><br><b>Raid Mode</b><br>Keeps other apps off Tarkov's cores, calms any that get busy, and puts everything back afterwards. Discord is always left alone.</td>
 </tr>
 </table>
 
