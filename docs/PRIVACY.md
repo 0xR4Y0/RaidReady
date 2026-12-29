@@ -28,7 +28,7 @@ Like any internet request, these show your IP address to the service that answer
 
 ## If you buy Pro
 
-You buy on Polar's website, in your browser. RaidReady never sees your card. Polar gives us your order details, such as your email address and country, so we can help with your purchase and refunds. Polar's own privacy policy covers what it does with your details.
+You buy on Polar's website, in your browser. RaidReady never sees your card. Polar gives us your order details, such as your email address and country, so we can help with your purchase. Polar's own privacy policy covers what it does with your details.
 
 ## Your rights
 
