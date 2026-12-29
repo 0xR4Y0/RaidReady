@@ -1,0 +1,8 @@
+name: Suggest an idea
+description: Something that would make RaidReady more useful
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: "What would you like?", description: "Tell us the problem it would solve, not only the feature." }
+    validations: { required: true }

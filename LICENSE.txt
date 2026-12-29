@@ -1,0 +1,8 @@
+RaidReady. All rights reserved.
+
+You may download and use RaidReady for free on any PC you own or have
+permission to change, under the terms in docs/TERMS.md.
+
+You may not sell it, share altered copies of it, or remove or get around its
+licence checks. Third-party software included in RaidReady keeps its own
+licence, listed in docs/THIRD-PARTY.txt.

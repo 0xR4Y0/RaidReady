@@ -1,0 +1,21 @@
+name: Report a problem
+description: Something didn't work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Please don't post account details, licence keys or other private information. Issues are public." }
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "What did you do, what did you expect, and what happened instead? Screenshots help." }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: RaidReady version, description: "Click your PC name at the bottom left to see it.", placeholder: "0.7.0" }
+    validations: { required: true }
+  - type: input
+    id: pc
+    attributes: { label: Your PC, placeholder: "Ryzen 7 9800X3D, RX 9070 XT, 32 GB RAM, Windows 11" }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: Console log, description: "Optional. Settings, Advanced, Console, then Copy. Read it through before you post it.", render: text }
