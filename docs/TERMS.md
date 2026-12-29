@@ -34,7 +34,7 @@ Every PC is different. Scores, fps ranges and advice are estimates, not promises
 
 ## Pro
 
-Pro is sold through Polar, which is the seller on your receipt and handles payment, tax and invoices. Your key works on the number of PCs shown when you buy.
+Pro is sold through Polar, which is the seller on your receipt and handles payment, tax and invoices. It's a single payment, not a subscription. Your key works on one PC at a time and is tied to that PC's motherboard. You can move it to a new PC from the Pro page.
 
 Pro checks your key online about once a day. It keeps working offline for up to 14 days between checks.
 

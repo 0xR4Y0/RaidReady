@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0
+
+- Raid Mode keeps other apps on a few cores of their own, so the rest stay clear for Tarkov
+- Raid Mode turns an app down further if it suddenly gets busy, and shows you which one
+- Other apps give up memory before Tarkov does, and your PC won't go to sleep in a queue
+- Apps go back to normal even if RaidReady is closed or crashes in the middle of a raid
+- Pro keys follow your motherboard, so reinstalling Windows doesn't count as a new PC
+
 ## 0.7.0, first public preview
 
 - PC scan with plain English fixes, and honest verdicts on your parts
