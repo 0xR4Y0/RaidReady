@@ -8,7 +8,7 @@
 
 RaidReady scans your PC for the settings that cost you fps in Escape from Tarkov, explains each one in plain English and helps you fix it. After a raid it shows your fps and the likely reason for every dip.
 
-**It's an early preview, and every feature is free while it lasts.**
+**It's an early version, and every feature is free for now.**
 
 ## See what caused every fps dip
 
