@@ -36,4 +36,4 @@ You can ask to see, correct or delete the order details we hold. To get in touch
 
 ## Removing everything
 
-Undo your changes on the Windows page first. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.
+Undo your changes on the Windows page first, and turn off Start with Windows in Settings if you use it. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.

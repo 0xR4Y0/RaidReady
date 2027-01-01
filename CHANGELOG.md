@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Start with Windows: opens in the tray when you sign in, without the admin question
+- While Raid Mode is switched on, closing or minimising puts RaidReady in the tray, and it hides itself when Tarkov starts
+- Tray menu to open it, switch Raid Mode, or close it
+
 ## 1.0.0
 
 - RaidReady Pro is on sale: one payment, one PC

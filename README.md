@@ -31,7 +31,7 @@ Leave RaidReady open while you play. Each raid gets its own debrief with average
 </tr>
 <tr>
 <td valign="top"><img src="assets/raids.png" alt="Tarkov raid history with map, server, ping and FPS"><br><b>Raid history</b><br>Every raid in Tarkov's own logs, with map, server, ping and loading time.</td>
-<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode keeping background apps off Tarkov's CPU cores"><br><b>Raid Mode</b><br>Keeps background apps off Tarkov's CPU cores, calms any that get busy, and puts everything back afterwards. Discord is always left alone.</td>
+<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode keeping background apps off Tarkov's CPU cores"><br><b>Raid Mode</b><br>Keeps background apps off Tarkov's CPU cores, calms any that get busy, and puts everything back afterwards. Discord is always left alone. RaidReady waits in the tray while you play.</td>
 </tr>
 </table>
 
@@ -96,6 +96,7 @@ Your scans, raids and settings stay on your PC. There are no accounts, ads or tr
 - **Windows settings:** Windows page, then **Undo all**.
 - **Tarkov settings:** Tarkov settings page, then **Backups**.
 - **Power plan:** Raid Mode page, then **Remove it**.
+- **Start with Windows:** Settings, then switch it off.
 
 Deleted junk files can't be brought back, and removed apps have to be reinstalled from the Microsoft Store. To uninstall, undo your changes, close RaidReady and delete its folder.
 </details>
