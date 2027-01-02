@@ -12,9 +12,15 @@ RaidReady finds what's causing low FPS, stutter and FPS drops in Escape from Tar
 
 **Free to download and use.** Pro is an optional €6.99 one-time upgrade for one PC. It adds Raid Mode every time you play, the full debrief for every raid, map comparison and the full network breakdown.
 
+## Before and after
+
+<p align="center"><img src="assets/before-after.webp" alt="Escape from Tarkov before and after RaidReady: 130 to 180 fps before, 190 to 235 fps after" width="100%"></p>
+
+<sub>Tested with: Ryzen 7 9800X3D, RX 9070 XT, 48 GB DDR5. Before is what this PC usually ran at. After is the average fps range across its recorded raids. Results vary by PC, but RaidReady can help.</sub>
+
 ## Find out why Tarkov stutters
 
-<p align="center"><img src="assets/debrief.gif" alt="Escape from Tarkov FPS chart showing what caused each FPS drop in a raid" width="100%"></p>
+<p align="center"><img src="assets/debrief.webp" alt="Escape from Tarkov FPS chart showing what caused each FPS drop in a raid" width="100%"></p>
 
 Leave RaidReady open while you play. Each raid gets its own debrief with average FPS, 1% lows, ping, loading times and a chart. Point at a red mark to see whether it was another app, your processor, your graphics card, memory or a loading hitch.
 
@@ -37,7 +43,7 @@ Leave RaidReady open while you play. Each raid gets its own debrief with average
 
 There's also a live monitor with a crash forecast, a network test, junk and startup cleanup, driver checks through Windows Update, and a console that shows every change the app makes.
 
-<sub>Screenshots use sample data.</sub>
+<sub>The PC check and raids shown are from a real PC. The Windows and Raid Mode pages use sample data.</sub>
 
 ## Download and install
 
