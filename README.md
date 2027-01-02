@@ -10,7 +10,15 @@
 
 RaidReady finds what's causing low FPS, stutter and FPS drops in Escape from Tarkov, explains it in plain English and helps you fix it. It checks your PC, Windows and Tarkov graphics settings, then shows your FPS after each raid with the likely reason for every dip.
 
-**Free to download and use.** Pro is an optional €6.99 one-time upgrade for one PC. It adds Raid Mode every time you play, the full debrief for every raid, one-button Rewind, map comparison and the full network breakdown.
+**Free to download and use.** Pro is an optional €6.99 one-time upgrade for one PC.
+
+<p align="center"><a href="#new-in-12-rewind">What's new</a> &nbsp;&nbsp; <a href="#what-it-does-for-tarkov-performance">Features</a> &nbsp;&nbsp; <a href="#free-and-pro">Free and Pro</a> &nbsp;&nbsp; <a href="#download-and-install">Install</a> &nbsp;&nbsp; <a href="#questions">Questions</a></p>
+
+## New in 1.2: Rewind
+
+<p align="center"><img src="assets/rewind.webp" alt="RaidReady Rewind showing why Tarkov FPS dropped and putting the PC's old settings back" width="100%"></p>
+
+**Tarkov ran better last week?** RaidReady saves how your PC is set up with every raid. When your FPS clearly drops, Rewind shows what changed since your better raids and puts it back. If nothing on your PC changed and Tarkov updated, it tells you that too.
 
 ## Before and after
 
@@ -24,28 +32,49 @@ RaidReady finds what's causing low FPS, stutter and FPS drops in Escape from Tar
 
 Leave RaidReady open while you play. Each raid gets its own debrief with average FPS, 1% lows, ping, loading times and a chart. Point at a red mark to see whether it was another app, your processor, your graphics card, memory or a loading hitch. Lag gets its own marks, and **Did it help?** compares your raids before and after every change you make.
 
-**Tarkov ran better last week?** RaidReady saves how your PC is set up with every raid. When your fps clearly drops, **Rewind** shows what changed since your better raids and puts it back. If it was the Tarkov update, it says so.
-
 ## What it does for Tarkov performance
 
 <table>
 <tr>
+<td width="50%" valign="top"><img src="assets/raidmode.png" alt="Raid Mode page with the Max it out button"><br><b>Raid Mode</b><br>Gives Tarkov everything while you play. Keeps other apps off its CPU cores, calms any that get busy, pauses Windows' own background jobs, then puts it all back. <b>Max it out</b> sets everything up with one button. Discord is always left alone.</td>
+<td width="50%" valign="top"><img src="assets/raids.png" alt="Tarkov raid history with map, server, ping and FPS"><br><b>Raid debrief</b><br>Every raid from Tarkov's own logs, with map, server, ping, loading time and FPS. See which maps run worst on your PC.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/tarkov.png" alt="Best Escape from Tarkov graphics settings picked for your PC"><br><b>Tarkov graphics settings</b><br>Presets for high FPS or visibility, picked for your hardware. Your old settings are backed up first.</td>
+<td width="50%" valign="top"><img src="assets/windows.png" alt="Windows 11 gaming optimisations as simple switches"><br><b>Windows 11 gaming tweaks</b><br>One rule: switch on means optimised. Switch it off and your old setting comes back.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/pc.png" alt="PC check for Escape from Tarkov showing CPU, GPU, RAM and monitor"><br><b>Honest PC check</b><br>Checks your RAM speed, refresh rate, processor threads, drivers, Resizable BAR and more. It also tells you when an upgrade isn't worth it.</td>
 <td width="50%" valign="top"><img src="assets/home.png" alt="Home page with a ready check, the last raid and things to fix"><br><b>Ready check</b><br>See at a glance if you're set for a raid, and what to sort first.</td>
-<td width="50%" valign="top"><img src="assets/pc.png" alt="PC check for Escape from Tarkov showing CPU, GPU, RAM and monitor"><br><b>Honest PC check</b><br>Checks your RAM speed, monitor refresh rate, processor threads, drivers and more. It also tells you when an upgrade isn't worth it.</td>
-</tr>
-<tr>
-<td valign="top"><img src="assets/tarkov.png" alt="Best Escape from Tarkov graphics settings picked for your PC"><br><b>Tarkov graphics settings</b><br>Presets for high FPS or visibility, picked for your hardware. Your old settings are backed up first.</td>
-<td valign="top"><img src="assets/windows.png" alt="Windows 11 gaming optimisations as simple switches"><br><b>Windows 11 gaming tweaks</b><br>One rule: switch on means optimised. Switch it off and your old setting comes back.</td>
-</tr>
-<tr>
-<td valign="top"><img src="assets/raids.png" alt="Tarkov raid history with map, server, ping and FPS"><br><b>Raid history</b><br>Every raid in Tarkov's own logs, with map, server, ping and loading time.</td>
-<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode keeping background apps off Tarkov's CPU cores"><br><b>Raid Mode</b><br>Gives Tarkov everything. Keeps other apps off its CPU cores, calms any that get busy, pauses Windows' own background jobs and puts it all back afterwards. <b>Max it out</b> sets everything up with one button. Discord is always left alone.</td>
 </tr>
 </table>
 
-There's also a live monitor with a crash forecast, a network test, junk and startup cleanup, driver checks through Windows Update, and a console that shows every change the app makes.
+**Also inside**
 
-<sub>The PC check and raids shown are from a real PC. The Windows and Raid Mode pages use sample data.</sub>
+- **Memory crash fix:** checks whether Windows can run out of memory to hand out, and sets up a bigger page file if you want one.
+- **Did it help?** compares raids on the same map before and after every change you make.
+- **Apps and cleanup:** what's worth closing before a raid, what starts with Windows, and how much junk you can clear.
+- **Network test:** finds where lag begins and the fastest DNS for you.
+- **PC health and live monitor:** plain English errors, driver checks through Windows Update, and a crash forecast.
+- **Undo everything:** one button puts your PC back to how it was.
+
+<sub>The PC check and raids shown are from a real PC. The Windows, Raid Mode and Rewind pages use sample data.</sub>
+
+## Free and Pro
+
+| | Free | Pro |
+|---|:---:|:---:|
+| PC check, fixes, Windows tweaks and Tarkov settings | Yes | Yes |
+| Apps, cleanup, drivers and live monitor | Yes | Yes |
+| Raid list with FPS, ping and loading times | Yes | Yes |
+| Full raid debrief with the reason for every dip | Latest raid | Every raid |
+| Raid Mode | 5 sessions | Always |
+| Rewind | See what changed | Put it back with one button |
+| Did it help? | Latest change | Every change |
+| Network test | The verdict | Every step, plus DNS switching |
+| Map comparison | No | Yes |
+
+Pro is €6.99 once, for one PC. No subscription. You can get it inside the app.
 
 ## Download and install
 
