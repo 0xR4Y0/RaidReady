@@ -102,6 +102,7 @@ Your scans, raids and settings stay on your PC. There are no accounts, ads or tr
 - **Windows settings:** Windows page, then **Undo all**.
 - **Tarkov settings:** Tarkov settings page, then **Backups**.
 - **Power plan:** Raid Mode page, then **Remove it**.
+- **DNS:** Network page, then **Put my old DNS back**.
 - **Start with Windows:** Settings, then switch it off.
 
 Deleted junk files can't be brought back, and removed apps have to be reinstalled from the Microsoft Store. To uninstall, undo your changes, close RaidReady and delete its folder.

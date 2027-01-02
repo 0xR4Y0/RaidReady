@@ -5,6 +5,7 @@
 - Start with Windows: opens in the tray when you sign in, without the admin question
 - While Raid Mode is switched on, closing or minimising puts RaidReady in the tray, and it hides itself when Tarkov starts
 - Tray menu to open it, switch Raid Mode, or close it
+- Pro: switch to the fastest DNS after the network test, and back again
 
 ## 1.0.0
 

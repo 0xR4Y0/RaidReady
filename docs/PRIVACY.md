@@ -1,6 +1,6 @@
 # Privacy
 
-Last updated 29 December 2026.
+Last updated 2 January 2027.
 
 The short version: your scans, raids and settings stay on your PC. There are no accounts, ads or tracking.
 
@@ -16,7 +16,7 @@ Tarkov's logs also contain your game account number. RaidReady doesn't keep it, 
 
 ## What leaves your PC, and when
 
-Network test: small pings to your router, Cloudflare and Google, and test lookups to Cloudflare, Google, Quad9 and your own DNS server. Only when you press the button.
+Network test: small pings to your router, Cloudflare and Google, and test lookups to Cloudflare, Google, Quad9 and your own DNS server. Only when you press the button. If you choose to switch DNS, that service looks up addresses for this PC from then on, under its own privacy policy.
 
 Drivers: when you check for drivers, Windows itself contacts Windows Update.
 
@@ -36,4 +36,4 @@ You can ask to see, correct or delete the order details we hold. To get in touch
 
 ## Removing everything
 
-Undo your changes on the Windows page first, and turn off Start with Windows in Settings if you use it. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.
+Undo your changes on the Windows page first, put your old DNS back on the Network page if you switched it, and turn off Start with Windows in Settings if you use it. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.
