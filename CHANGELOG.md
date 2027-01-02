@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0
+
+- Max it out: one button on the Raid Mode page that sets up everything that helps, and shows you each step first
+- Page file check and fix, for crashes when Windows runs out of memory to hand out
+- Did it help?: compares raids on the same map before and after each change
+- Connection lag is marked on the raid chart, with whether it began in your home
+- Raid Mode pauses search indexing and update downloads while you play
+- Raid Mode can close apps you pick, and opens them again afterwards
+- Tarkov's own "Only use physical cores" option, as a switch
+- Riskier options sit under Advanced users, each with a warning and an undo
+
 ## 1.1.0
 
 - Updates inside the app: press Update and restart, and RaidReady does the rest

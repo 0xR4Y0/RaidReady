@@ -1,6 +1,6 @@
 # Terms
 
-Last updated 29 December 2026.
+Last updated 2 January 2027.
 
 The short version: RaidReady is a tool you run on your own PC, at your own choice. It shows you what it will change, and you can undo its settings.
 
@@ -19,6 +19,8 @@ Please don't sell it, share altered copies of it, or remove or get around its li
 RaidReady only changes your PC when you press a button or switch something on. It saves the old value of each setting first, so you can put it back.
 
 Some things can't be undone from inside RaidReady: junk files you delete are gone, removed apps have to be reinstalled from the Microsoft Store, and drivers come from Windows Update.
+
+Advanced options go further. Changing the page file uses drive space and needs a restart, and closing apps while you play can lose unsaved work in them. RaidReady warns you before each one.
 
 Keep your own backups of anything you can't afford to lose.
 

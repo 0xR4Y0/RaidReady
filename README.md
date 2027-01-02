@@ -22,7 +22,7 @@ RaidReady finds what's causing low FPS, stutter and FPS drops in Escape from Tar
 
 <p align="center"><img src="assets/debrief.webp" alt="Escape from Tarkov FPS chart showing what caused each FPS drop in a raid" width="100%"></p>
 
-Leave RaidReady open while you play. Each raid gets its own debrief with average FPS, 1% lows, ping, loading times and a chart. Point at a red mark to see whether it was another app, your processor, your graphics card, memory or a loading hitch.
+Leave RaidReady open while you play. Each raid gets its own debrief with average FPS, 1% lows, ping, loading times and a chart. Point at a red mark to see whether it was another app, your processor, your graphics card, memory or a loading hitch. Lag gets its own marks, and **Did it help?** compares your raids before and after every change you make.
 
 ## What it does for Tarkov performance
 
@@ -37,7 +37,7 @@ Leave RaidReady open while you play. Each raid gets its own debrief with average
 </tr>
 <tr>
 <td valign="top"><img src="assets/raids.png" alt="Tarkov raid history with map, server, ping and FPS"><br><b>Raid history</b><br>Every raid in Tarkov's own logs, with map, server, ping and loading time.</td>
-<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode keeping background apps off Tarkov's CPU cores"><br><b>Raid Mode</b><br>Keeps background apps off Tarkov's CPU cores, calms any that get busy, and puts everything back afterwards. Discord is always left alone. RaidReady waits in the tray while you play.</td>
+<td valign="top"><img src="assets/raidmode.png" alt="Raid Mode keeping background apps off Tarkov's CPU cores"><br><b>Raid Mode</b><br>Gives Tarkov everything. Keeps other apps off its CPU cores, calms any that get busy, pauses Windows' own background jobs and puts it all back afterwards. <b>Max it out</b> sets everything up with one button. Discord is always left alone.</td>
 </tr>
 </table>
 
@@ -105,6 +105,7 @@ Your scans, raids and settings stay on your PC. There are no accounts, ads or tr
 - **Tarkov settings:** Tarkov settings page, then **Backups**.
 - **Power plan:** Raid Mode page, then **Remove it**.
 - **DNS:** Network page, then **Put my old DNS back**.
+- **Page file:** Raid Mode page, under Advanced users, then **Put it back**. Restart your PC afterwards.
 - **Start with Windows:** Settings, then switch it off.
 
 Deleted junk files can't be brought back, and removed apps have to be reinstalled from the Microsoft Store. To uninstall, undo your changes, close RaidReady and delete its folder.

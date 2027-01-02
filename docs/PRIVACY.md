@@ -18,6 +18,8 @@ Tarkov's logs also contain your game account number. RaidReady doesn't keep it, 
 
 Network test: small pings to your router, Cloudflare and Google, and test lookups to Cloudflare, Google, Quad9 and your own DNS server. Only when you press the button. If you choose to switch DNS, that service looks up addresses for this PC from then on, under its own privacy policy.
 
+While you play: two small pings a second to your router and Cloudflare, so the debrief can show connection lag. You can switch this off on the Raid Mode page.
+
 Drivers: when you check for drivers, Windows itself contacts Windows Update.
 
 Update check: when RaidReady opens, and every few hours after that, it asks GitHub for the newest version number. If you press update, it downloads the new version from GitHub.
@@ -36,4 +38,4 @@ You can ask to see, correct or delete the order details we hold. To get in touch
 
 ## Removing everything
 
-Undo your changes on the Windows page first, put your old DNS back on the Network page if you switched it, and turn off Start with Windows in Settings if you use it. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.
+Undo your changes on the Windows page first, put your old DNS back on the Network page and your page file back on the Raid Mode page if you changed them, and turn off Start with Windows in Settings if you use it. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.
