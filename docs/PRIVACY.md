@@ -38,4 +38,4 @@ You can ask to see, correct or delete the order details we hold. To get in touch
 
 ## Removing everything
 
-Undo your changes on the Windows page first, put your old DNS back on the Network page and your page file back on the Raid Mode page if you changed them, and turn off Start with Windows in Settings if you use it. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.
+Press Undo everything in Settings first, and restart your PC if it asks. If you changed Tarkov's graphics settings, put them back under Backups on the Tarkov settings page. Then close RaidReady and delete its program folder and the RaidReady folder in AppData.

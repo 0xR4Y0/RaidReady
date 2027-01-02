@@ -101,14 +101,11 @@ Your scans, raids and settings stay on your PC. There are no accounts, ads or tr
 <details>
 <summary><b>How do I undo everything?</b></summary><br>
 
-- **Windows settings:** Windows page, then **Undo all**.
-- **Tarkov settings:** Tarkov settings page, then **Backups**.
-- **Power plan:** Raid Mode page, then **Remove it**.
-- **DNS:** Network page, then **Put my old DNS back**.
-- **Page file:** Raid Mode page, under Advanced users, then **Put it back**. Restart your PC afterwards.
-- **Start with Windows:** Settings, then switch it off.
+Go to Settings and press **Undo everything**. It puts back your Windows settings, graphics driver settings, DNS, page file, startup apps and power plan. Restart your PC afterwards.
 
-Deleted junk files can't be brought back, and removed apps have to be reinstalled from the Microsoft Store. To uninstall, undo your changes, close RaidReady and delete its folder.
+For Tarkov's graphics settings, go to the Tarkov settings page, then **Backups**.
+
+Deleted junk files can't be brought back, and removed apps have to be reinstalled from the Microsoft Store. To uninstall, undo everything, close RaidReady and delete its folder.
 </details>
 
 <details>

@@ -9,6 +9,11 @@
 - Raid Mode pauses search indexing and update downloads while you play
 - Raid Mode can close apps you pick, and opens them again afterwards
 - Tarkov's own "Only use physical cores" option, as a switch
+- What Raid Mode did: each raid debrief lists what it held back, paused and closed
+- Undo everything: one button in Settings that puts your PC back to how it was
+- New Windows switches for Tarkov: ignore display scaling, and fullscreen optimisations
+- Tarkov's own RAM cleaner, as a switch
+- The PC check spots when Resizable BAR is off
 - Riskier options sit under Advanced users, each with a warning and an undo
 
 ## 1.1.0
