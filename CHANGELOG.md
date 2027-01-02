@@ -2,6 +2,9 @@
 
 ## 1.2.0
 
+- Rewind: saves your PC's setup with every raid, shows what changed when your fps drops, and puts it back (one-button rewind is Pro)
+- New Apps page with icons, clear names and what's worth closing
+- RaidReady no longer lists its own window as an app you can close
 - Max it out: one button on the Raid Mode page that sets up everything that helps, and shows you each step first
 - Page file check and fix, for crashes when Windows runs out of memory to hand out
 - Did it help?: compares raids on the same map before and after each change
