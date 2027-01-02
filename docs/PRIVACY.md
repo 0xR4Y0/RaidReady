@@ -20,7 +20,7 @@ Network test: small pings to your router, Cloudflare and Google, and test lookup
 
 Drivers: when you check for drivers, Windows itself contacts Windows Update.
 
-Update check: when RaidReady opens, it asks GitHub for the newest version number, once a download page exists.
+Update check: when RaidReady opens, and every few hours after that, it asks GitHub for the newest version number. If you press update, it downloads the new version from GitHub.
 
 Pro: when you activate a key and about once a day after that, RaidReady sends Polar the key, its activation number, a one-way code for this PC and a short label like "PC 3F9A". Your PC's name isn't sent.
 

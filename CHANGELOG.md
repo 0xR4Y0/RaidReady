@@ -2,6 +2,7 @@
 
 ## 1.1.0
 
+- Updates inside the app: press Update and restart, and RaidReady does the rest
 - Start with Windows: opens in the tray when you sign in, without the admin question
 - While Raid Mode is switched on, closing or minimising puts RaidReady in the tray, and it hides itself when Tarkov starts
 - Tray menu to open it, switch Raid Mode, or close it

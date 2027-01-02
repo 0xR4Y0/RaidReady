@@ -51,6 +51,8 @@ There's also a live monitor with a crash forecast, a network test, junk and star
 2. Extract the whole folder. Keep the files together.
 3. Run **RaidReady.exe** and say yes to the admin prompt.
 
+You only do this once. When a new version comes out, RaidReady shows **Update available**, and one button installs it and restarts the app.
+
 > [!NOTE]
 > Windows may say "Windows protected your PC", because the app isn't signed with a paid certificate yet. Check that you downloaded it from this page, then choose **More info** and **Run anyway**. Each release lists a SHA-256 checksum if you want to verify the file.
 
